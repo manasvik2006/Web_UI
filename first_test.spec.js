@@ -4,9 +4,10 @@ test('My First Playwright Test', async ({page}) => {
 
     await page.goto('https://www.google.com');
 
-await expect(page).toHaveTitle(/Google/);
+    await expect(page).toHaveTitle(/Google/);
 
-console.log('Google opened successfully');
+    console.log('Google opened successfully');
 
-await page.pause();
+    await page.pause();
+    
 });
