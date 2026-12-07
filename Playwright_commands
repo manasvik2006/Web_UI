@@ -1,1 +1,13 @@
+mkdir playwright
 
+cd playwright
+
+npm init playwright@latest
+
+npx.cmd playwright test
+
+npx playwright show-report
+
+npx.cmd playwright test tests/first_test.spec.js --project=chromium --headed
+
+npx playwright show-report
